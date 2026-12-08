@@ -1,8 +1,8 @@
-{% set version = "0.17.6" %}
+{% set version = "0.17.7" %}
 
 package:
   name: bioat
-  version: "0.17.7"
+  version: "{{ version }}"
 
 source:
   url: https://files.pythonhosted.org/packages/source/b/bioat/bioat-{{ version }}.tar.gz
