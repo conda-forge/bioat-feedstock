@@ -1,12 +1,12 @@
-{% set version = "0.17.4" %}
+{% set version = "0.17.6" %}
 
 package:
   name: bioat
-  version: "0.17.4"
+  version: "0.17.6"
 
 source:
   url: https://pypi.org/packages/source/b/bioat/bioat-{{ version }}.tar.gz
-  sha256: "aba6db33185c429ff3ba17b81a14cc2364639f4bd8eafdf1ebb582b4875f3192"
+  sha256: "aaaa172e1a5351ff91e27bc30685162bf4ae695b17130a1797be980a065f4bb6"
 
 build:
   entry_points:
@@ -18,7 +18,7 @@ build:
 requirements:
   host:
     - python >=3.10.0,<4.0
-    - poetry-core
+    - uv-build >=0.12.3,<0.13.0
     - pip
   run:
     - python >=3.10.0,<4.0
