@@ -2,11 +2,11 @@
 
 package:
   name: bioat
-  version: "0.17.6"
+  version: "0.17.7"
 
 source:
   url: https://files.pythonhosted.org/packages/source/b/bioat/bioat-{{ version }}.tar.gz
-  sha256: "aaaa172e1a5351ff91e27bc30685162bf4ae695b17130a1797be980a065f4bb6"
+  sha256: "60238926286fe674282546ef6b89e4ad0b804adf13c4fd939a73fcc630569179"
 
 build:
   entry_points:
